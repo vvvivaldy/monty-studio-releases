@@ -1,5 +1,9 @@
 Monty Studio — third-party notices
 
+Reverse API Engineer 0.20.0 (MIT), https://github.com/kalil0321/reverse-api-engineer
+Only isolation.names and JSON schema methods in isolation.shaper are used.
+The bundled subset and license are in rae and licenses/reverse-api-engineer.
+
 Electronic distribution includes independent command line programs.
 The licenses of the included works are in the subdirectories next to this file.
 Electron and Chromium notices are part of the Electron distribution.
