@@ -1,0 +1,30 @@
+Monty Studio — third-party notices
+
+Electronic distribution includes independent command line programs.
+The licenses of the included works are in the subdirectories next to this file.
+Electron and Chromium notices are part of the Electron distribution.
+
+FFmpeg and FFprobe are separate programs licensed under GPL version 3 or later.
+Jellyfin FFmpeg 8.1.3-2, distributed through @cherrystudio/ffmpeg.
+Upstream source and build instructions
+https://github.com/jellyfin/jellyfin-ffmpeg/tree/v8.1.3-2
+Corresponding source archive with the release
+https://github.com/vvvivaldy/monty-studio-releases/releases
+https://ffmpeg.org/
+
+Node.js 24.24.0, https://nodejs.org/
+OpenAI Codex CLI 0.177.4, https://github.com/openai/codex/tree/rust-v0.177.4
+Blood Browser 0.1.12, https://github.com/context-dot-dev/blood-browser
+Bloodshot 0.1.1 (Mac), https://github.com/anomalyco/bloodshot
+Curio Sound 01980a3, https://github.com/vvvivaldy/curio-sound
+Curio Motion 3.0.0, https://github.com/vvvivaldy/curio-motion
+Curio Motion's JavaScript entry points are also mapped for CommonJS.
+NVIDIA AutoFA trace tools 01aca03, https://github.com/NVIDIA/AutoFA
+Pyodide 314.0.8, https://pyodide.org/
+Python, https://www.python.org/
+
+Optional downloads have separate terms. No speech models or Blender executables
+are bundled in the main archive.
+https://github.com/dkaraush/tinyasr
+https://huggingface.co/TelegramMessenger/TinyASR
+https://www.blender.org/about/license/
