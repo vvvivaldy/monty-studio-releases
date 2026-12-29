@@ -22,9 +22,17 @@ Curio Motion's JavaScript entry points are also mapped for CommonJS.
 NVIDIA AutoFA trace tools 01aca03, https://github.com/NVIDIA/AutoFA
 Pyodide 314.0.8, https://pyodide.org/
 Python, https://www.python.org/
+CPython 3.14.11, https://github.com/astral-sh/python-build-standalone
+NousResearch SDK v1.1.2, https://github.com/NousResearch/hermes-agent/tree/v1.1.2
+MLX and mlx-audio on macOS, https://github.com/Blaizzy/mlx-audio
+qwentts.cpp on Windows, https://github.com/ServeurpersoCom/qwentts.cpp
+ggml, https://github.com/ServeurpersoCom/ggml
+See runtime/licenses/studio and the bundled runtime for component licenses.
 
 Optional downloads have separate terms. No speech models or Blender executables
 are bundled in the main archive.
 https://github.com/dkaraush/tinyasr
 https://huggingface.co/TelegramMessenger/TinyASR
+https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit
+https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF
 https://www.blender.org/about/license/
